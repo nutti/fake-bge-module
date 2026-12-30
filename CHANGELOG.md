@@ -2,7 +2,14 @@
 
 # Change Log
 
-## [Unreleased](https://github.com/nutti/fake-bge-module/compare/20260731...main)
+## [Unreleased](https://github.com/nutti/fake-bge-module/compare/20261230...main)
+
+<!-- markdownlint-disable-next-line MD013 -->
+## [20261230](https://github.com/nutti/fake-bge-module/compare/20260731...20261230) - 2026.12.30
+
+### Other Updates
+
+* Merge fake-bpy-module update ([20261230](https://github.com/nutti/fake-bpy-module/releases/tag/20261230))
 
 <!-- markdownlint-disable-next-line MD013 -->
 ## [20260731](https://github.com/nutti/fake-bge-module/compare/20260228...20260731) - 2026.7.31
